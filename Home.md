@@ -2,16 +2,6 @@ Welcome to the wiki for the LIG working group on interpretable AI!
 
 Our goal is to explore the field of interpretable AI by fostering collaboration, collecting valuable resources, and promoting knowledge sharing among researchers.
 
-## Table of Contents
-
-[Introduction to Interpretable AI](#introduction-to-interpretable-ai)
-
-[Definitions and Concepts](#definitions-and-concepts)
-
-[Related Work](#related-work)
-
-[People](#people)
-
 ## Introduction to Interpretable AI
 
 High-level introduction into the fundamental principles and objectives of interpretable AI of bridging the gap between complex machine learning models and human understanding. [Learn more](https://github.com/PeyrardM/lig-wg-xai/wiki/Introduction-to-Interpretable-AI)
@@ -25,7 +15,7 @@ High-level introduction into the fundamental principles and objectives of interp
 
 ## Important Concepts
 
-A curated collection of key definitions and concepts in the field of interpretable AI. The goal is to approach the problem from different perspective so we are also interested in peripheral concepts. [Discover more]()
+A curated collection of key definitions and concepts in the field of interpretable AI. The goal is to approach the problem from different perspective so we are also interested in peripheral concepts. [Discover more](https://github.com/PeyrardM/lig-wg-xai/wiki/Important-Concepts)
 
 
 ## Research 
