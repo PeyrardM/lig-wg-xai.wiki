@@ -25,4 +25,4 @@ To stay informed about the latest developments in the field, we record short sum
 
 ## Get Involved
 
-If you are interested in joining the group or collaborating on the wiki, you are welcome to do so. Just [contact us](mailto:maxime.peyrard@univ-grenobles-alpes.fr)
+If you are interested in joining the group or collaborating on the wiki, you are welcome to do so, just [contact us](mailto:maxime.peyrard@univ-grenobles-alpes.fr)
