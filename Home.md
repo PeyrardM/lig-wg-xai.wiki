@@ -14,7 +14,7 @@ Our goal is to explore the field of interpretable AI by fostering collaboration,
 
 ## Introduction to Interpretable AI
 
-High-level introduction into the fundamental principles and objectives of interpretable AI of bridging the gap between complex machine learning models and human understanding. [Learn more]()
+High-level introduction into the fundamental principles and objectives of interpretable AI of bridging the gap between complex machine learning models and human understanding. [Learn more](https://github.com/PeyrardM/lig-wg-xai/wiki/Introduction-to-Interpretable-AI)
 
 #### External resources
 - __Interpretable Machine Learning__ book by Christoph Molnar: [link](https://christophm.github.io/interpretable-ml-book/)
