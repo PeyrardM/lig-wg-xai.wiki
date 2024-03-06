@@ -21,7 +21,7 @@ A curated collection of key definitions and concepts in the field of interpretab
 ## Research 
 
 To stay informed about the latest developments in the field, we record short summaries of relevant papers of interest. 
-[Browse collection]()
+[Browse collection](https://github.com/PeyrardM/lig-wg-xai/wiki/Research)
 
 ## Get Involved
 
